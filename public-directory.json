@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.7",
-  "dataVersion": "2026-11-11",
-  "generatedAt": "2026-11-11T15:02:07+09:00",
-  "period": "2026.11",
+  "dataVersion": "2026-12-01",
+  "generatedAt": "2026-12-01T18:00:08+09:00",
+  "period": "2026.12",
   "title": "혜전대학교 공개 전화번호부",
   "directoryMode": "public",
   "contactExportEnabled": false,
@@ -17,7 +17,7 @@
           "fax": "",
           "people": [
             {
-              "personKey": "b0060b60590a1be382666926",
+              "personKey": "28a475fc6d18b13134e75836",
               "name": "윤○○",
               "title": "계장",
               "duty": "",
@@ -35,7 +35,7 @@
           "fax": "",
           "people": [
             {
-              "personKey": "6527fbd8083c013b4d2af85d",
+              "personKey": "c09e40c5c0f6c55c490b5882",
               "name": "정○○",
               "title": "처장",
               "duty": "",
@@ -53,7 +53,7 @@
           "fax": "",
           "people": [
             {
-              "personKey": "d242b8e2fdd2834f8348b9f8",
+              "personKey": "0fbd1257d6a1613a15604e43",
               "name": "최○○",
               "title": "팀장",
               "duty": "",
@@ -67,7 +67,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "f08d69335397514162cecc4c",
+              "personKey": "23d9cd2cdb152907e661da5a",
               "name": "김○○",
               "title": "계장",
               "duty": "통신",
@@ -86,7 +86,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "eb7010bcbdfab931bfc510f0",
+              "personKey": "5940d44488043cfa20907d92",
               "name": "김○○",
               "title": "",
               "duty": "총무",
@@ -102,7 +102,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "16a1bc8d1b334cb8a2c50ced",
+              "personKey": "6a889326dd6477a9c81dbbf3",
               "name": "김○○",
               "title": "",
               "duty": "건축",
@@ -118,7 +118,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "f76f07375daa6a73d9509664",
+              "personKey": "1abfe0e309b9f1101ebc9a22",
               "name": "이○○",
               "title": "",
               "duty": "급여",
@@ -135,7 +135,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "88965f4edb97c08b7c551c00",
+              "personKey": "a683af2552458cca68a7567d",
               "name": "이○○",
               "title": "",
               "duty": "버스",
@@ -148,7 +148,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "66a64241f202086a63a4e2c0",
+              "personKey": "eaf5d9ec3a933b3d5cde3cc8",
               "name": "이○○",
               "title": "",
               "duty": "영선",
@@ -159,7 +159,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "d19f9df9c0be996ac915b690",
+              "personKey": "37fb8628cc6c46b8d1afe204",
               "name": "전○○",
               "title": "",
               "duty": "영선",
@@ -170,7 +170,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "abe3f47d922bce9cf6295052",
+              "personKey": "14d21ef8a64da91bfb474f0a",
               "name": "박○○",
               "title": "",
               "duty": "방사선",
@@ -189,7 +189,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "e495e52b6c25c430789ad0a0",
+              "personKey": "88ccdd808b849a97657ccc31",
               "name": "영○○",
               "title": "",
               "duty": "",
@@ -207,7 +207,7 @@
           "fax": "",
           "people": [
             {
-              "personKey": "179dcafdc4861740657fc97e",
+              "personKey": "132c6b58f7188d1cb3fa7d72",
               "name": "임○○",
               "title": "팀장",
               "duty": "",
@@ -223,7 +223,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "ccf9108cbaf16b06849c1823",
+              "personKey": "a2a9de0a4edb78b2d51504d7",
               "name": "최○○",
               "title": "",
               "duty": "지출",
@@ -241,7 +241,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "65f01edf8b73156272afceaf",
+              "personKey": "7fa400d4f33f32339214b95d",
               "name": "이○○",
               "title": "",
               "duty": "수입",
@@ -267,7 +267,7 @@
           "fax": "",
           "people": [
             {
-              "personKey": "2cb93ea65a94a1125edcf6e7",
+              "personKey": "507430d9ba2aee9abe73374b",
               "name": "김○○",
               "title": "",
               "duty": "",
@@ -278,7 +278,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "a6e7566ca457f989d444ba95",
+              "personKey": "28aacfba5df67015c82cb668",
               "name": "진○○",
               "title": "",
               "duty": "",
@@ -296,7 +296,7 @@
           "fax": "",
           "people": [
             {
-              "personKey": "3fad3a0de016b8ed3017d629",
+              "personKey": "e6a829ae8731320f1a730bc4",
               "name": "남○○",
               "title": "처장",
               "duty": "",
@@ -314,7 +314,7 @@
           "fax": "",
           "people": [
             {
-              "personKey": "a1ca0cfd15888bad40c31426",
+              "personKey": "762665d427107abe34ebd988",
               "name": "정○○",
               "title": "팀장",
               "duty": "",
@@ -329,7 +329,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "e2110255da94759657a58f7b",
+              "personKey": "daa8322b5e419119aae6d84b",
               "name": "양○○",
               "title": "",
               "duty": "예산",
@@ -344,7 +344,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "2ffb44d57acbde95b346e5e9",
+              "personKey": "65d5053c3cce0598e7a1f518",
               "name": "이○○",
               "title": "",
               "duty": "평가",
@@ -359,7 +359,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "b2b3c9295eb0a0a6db8cf963",
+              "personKey": "a906ae613047f7b94b2e7e60",
               "name": "설○○",
               "title": "",
               "duty": "기획",
@@ -381,7 +381,7 @@
           "fax": "",
           "people": [
             {
-              "personKey": "a1ca0cfd15888bad40c31426",
+              "personKey": "762665d427107abe34ebd988",
               "name": "정○○",
               "title": "팀장",
               "duty": "",
@@ -392,7 +392,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "2ffb44d57acbde95b346e5e9",
+              "personKey": "65d5053c3cce0598e7a1f518",
               "name": "이○○",
               "title": "",
               "duty": "",
@@ -410,7 +410,7 @@
           "fax": "",
           "people": [
             {
-              "personKey": "c0ad977246c7d3a5004a12c4",
+              "personKey": "20485aea021c5044f04a72a1",
               "name": "오○○",
               "title": "처장",
               "duty": "",
@@ -428,7 +428,7 @@
           "fax": "",
           "people": [
             {
-              "personKey": "3e9674561fb07e4f55fd6411",
+              "personKey": "36b083dc7aa2b358f033b27c",
               "name": "김○○",
               "title": "팀장",
               "duty": "",
@@ -444,7 +444,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "1a1d463802407b8910e9f93c",
+              "personKey": "9c325886da4c6b850de958f7",
               "name": "이○○",
               "title": "",
               "duty": "학적",
@@ -463,7 +463,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "d5dff17c017461f9959a22f5",
+              "personKey": "69d878d66358422883150285",
               "name": "한○○",
               "title": "",
               "duty": "인사",
@@ -481,7 +481,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "1e260d40c07ea4dba72ebf79",
+              "personKey": "e59eaa3cd47c025eb27cb5fc",
               "name": "곽○○",
               "title": "",
               "duty": "수업",
@@ -501,7 +501,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "10ee402e916b4f4ab8c43cf5",
+              "personKey": "9d05e06237e0bff4cfcc395e",
               "name": "이○○",
               "title": "",
               "duty": "",
@@ -519,7 +519,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "4d51c682295f9d0cd90413a9",
+              "personKey": "3f71ff34ccb62a320e59c029",
               "name": "이○○",
               "title": "",
               "duty": "조교",
@@ -540,7 +540,7 @@
           "fax": "",
           "people": [
             {
-              "personKey": "1b9ebef36362d4094e1a0fd1",
+              "personKey": "6c380e67433abc2e7c7fedfb",
               "name": "권○○",
               "title": "센터장",
               "duty": "",
@@ -551,7 +551,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "b3fdf7b8c2515b7ca643f3b3",
+              "personKey": "b9d0b9ed820e20dc1cd85036",
               "name": "최○○",
               "title": "팀장",
               "duty": "",
@@ -562,7 +562,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "3df85d69e945149ebf6a2e3c",
+              "personKey": "911f140b5eb166107295fcc5",
               "name": "김○○",
               "title": "",
               "duty": "",
@@ -584,7 +584,7 @@
           "fax": "",
           "people": [
             {
-              "personKey": "b3fdf7b8c2515b7ca643f3b3",
+              "personKey": "b9d0b9ed820e20dc1cd85036",
               "name": "최○○",
               "title": "팀장",
               "duty": "",
@@ -604,7 +604,7 @@
           "fax": "",
           "people": [
             {
-              "personKey": "3e9674561fb07e4f55fd6411",
+              "personKey": "36b083dc7aa2b358f033b27c",
               "name": "김○○",
               "title": "팀장",
               "duty": "",
@@ -615,7 +615,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "1a1d463802407b8910e9f93c",
+              "personKey": "9c325886da4c6b850de958f7",
               "name": "이○○",
               "title": "",
               "duty": "",
@@ -633,7 +633,7 @@
           "fax": "",
           "people": [
             {
-              "personKey": "3e9674561fb07e4f55fd6411",
+              "personKey": "36b083dc7aa2b358f033b27c",
               "name": "김○○",
               "title": "팀장",
               "duty": "",
@@ -644,7 +644,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "4d51c682295f9d0cd90413a9",
+              "personKey": "3f71ff34ccb62a320e59c029",
               "name": "이○○",
               "title": "",
               "duty": "조교",
@@ -662,7 +662,7 @@
           "fax": "",
           "people": [
             {
-              "personKey": "036ded83ee22ab9acb972637",
+              "personKey": "b1e1eb12b5f5a40f68ab0502",
               "name": "김○○",
               "title": "책임교수",
               "duty": "",
@@ -673,7 +673,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "3e9674561fb07e4f55fd6411",
+              "personKey": "36b083dc7aa2b358f033b27c",
               "name": "김○○",
               "title": "팀장",
               "duty": "",
@@ -684,7 +684,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "10ee402e916b4f4ab8c43cf5",
+              "personKey": "9d05e06237e0bff4cfcc395e",
               "name": "이○○",
               "title": "",
               "duty": "",
@@ -702,7 +702,7 @@
           "fax": "",
           "people": [
             {
-              "personKey": "b3fdf7b8c2515b7ca643f3b3",
+              "personKey": "b9d0b9ed820e20dc1cd85036",
               "name": "최○○",
               "title": "팀장",
               "duty": "",
@@ -720,7 +720,7 @@
           "fax": "",
           "people": [
             {
-              "personKey": "3e9674561fb07e4f55fd6411",
+              "personKey": "36b083dc7aa2b358f033b27c",
               "name": "김○○",
               "title": "팀장",
               "duty": "",
@@ -738,7 +738,7 @@
           "fax": "",
           "people": [
             {
-              "personKey": "3e9674561fb07e4f55fd6411",
+              "personKey": "36b083dc7aa2b358f033b27c",
               "name": "김○○",
               "title": "팀장",
               "duty": "",
@@ -756,7 +756,7 @@
           "fax": "",
           "people": [
             {
-              "personKey": "d89b8603f12acb0743df4a1e",
+              "personKey": "e43a4add2ee4cdef7cfc4c13",
               "name": "한○○",
               "title": "처장",
               "duty": "",
@@ -774,7 +774,7 @@
           "fax": "",
           "people": [
             {
-              "personKey": "cedeec34d307108bdb68041a",
+              "personKey": "46ab7ac24bc9273c762a2e5c",
               "name": "맹○○",
               "title": "팀장",
               "duty": "",
@@ -790,7 +790,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "b010d590f1cc4d5f12a12969",
+              "personKey": "34ba37b3044c047e9cb2ebd5",
               "name": "이○○",
               "title": "계장",
               "duty": "입시",
@@ -808,7 +808,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "d0d692e81c41f0645dd41c44",
+              "personKey": "a5dc5585d690f472dcd270e0",
               "name": "최○○",
               "title": "",
               "duty": "입시",
@@ -826,7 +826,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "a31a9adae9553f58cb6ed66a",
+              "personKey": "1f842812cbe470659ef46f6c",
               "name": "김○○",
               "title": "",
               "duty": "입시",
@@ -837,7 +837,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "8cb83ee12af94f367d17963c",
+              "personKey": "e94ecf5950a0be67d8aff750",
               "name": "김○○",
               "title": "",
               "duty": "조교",
@@ -862,7 +862,7 @@
           "fax": "",
           "people": [
             {
-              "personKey": "3d7a085689e8fe90a8ea86c0",
+              "personKey": "d565f6bf60bde48888b0f080",
               "name": "전○○",
               "title": "처장",
               "duty": "",
@@ -880,7 +880,7 @@
           "fax": "",
           "people": [
             {
-              "personKey": "812df93c00c35b252393eab3",
+              "personKey": "25a851f8b574dc1d0b8b8fb3",
               "name": "임○○",
               "title": "팀장",
               "duty": "",
@@ -896,7 +896,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "3b53fd5ddf96823058afa463",
+              "personKey": "10d5ed58ce02fd2b75ee592f",
               "name": "박○○",
               "title": "",
               "duty": "",
@@ -913,7 +913,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "725b6098d4dfa5df7543ddb0",
+              "personKey": "56a76f452af1e5b387f18244",
               "name": "최○○",
               "title": "",
               "duty": "상담사",
@@ -928,7 +928,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "248fc1df241f88db0c3d1540",
+              "personKey": "d55a40c5ab51984c07e909ec",
               "name": "김○○",
               "title": "",
               "duty": "보건실",
@@ -949,7 +949,7 @@
           "fax": "",
           "people": [
             {
-              "personKey": "812df93c00c35b252393eab3",
+              "personKey": "25a851f8b574dc1d0b8b8fb3",
               "name": "임○○",
               "title": "팀장",
               "duty": "국가장학,대출",
@@ -963,7 +963,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "55bfa8bc662ee83882d1990e",
+              "personKey": "a2cc17b546e433803f7f432a",
               "name": "임○○",
               "title": "",
               "duty": "교내외장학",
@@ -979,7 +979,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "3b53fd5ddf96823058afa463",
+              "personKey": "10d5ed58ce02fd2b75ee592f",
               "name": "박○○",
               "title": "",
               "duty": "",
@@ -1000,7 +1000,7 @@
           "fax": "",
           "people": [
             {
-              "personKey": "3d7a085689e8fe90a8ea86c0",
+              "personKey": "d565f6bf60bde48888b0f080",
               "name": "전○○",
               "title": "관장",
               "duty": "",
@@ -1011,7 +1011,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "812df93c00c35b252393eab3",
+              "personKey": "25a851f8b574dc1d0b8b8fb3",
               "name": "임○○",
               "title": "팀장",
               "duty": "",
@@ -1029,7 +1029,7 @@
           "fax": "",
           "people": [
             {
-              "personKey": "52652b8cae10aa84ed4f896c",
+              "personKey": "469e58dcbb8cbb656eff931c",
               "name": "김○○",
               "title": "",
               "duty": "주간",
@@ -1040,7 +1040,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "97650dcae346119fcefebe56",
+              "personKey": "27af3951de1607862307b490",
               "name": "강○○",
               "title": "",
               "duty": "야간",
@@ -1058,7 +1058,7 @@
           "fax": "",
           "people": [
             {
-              "personKey": "07492b42ba1854c289eee268",
+              "personKey": "8e1d5bb4d083ef871e33c28c",
               "name": "김○○",
               "title": "",
               "duty": "야간",
@@ -1076,7 +1076,7 @@
           "fax": "",
           "people": [
             {
-              "personKey": "415ac2c0b2c5a0230a0b3f87",
+              "personKey": "19da7fa771c12d427daf25a3",
               "name": "임○○",
               "title": "센터장",
               "duty": "",
@@ -1087,7 +1087,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "812df93c00c35b252393eab3",
+              "personKey": "25a851f8b574dc1d0b8b8fb3",
               "name": "임○○",
               "title": "팀장",
               "duty": "",
@@ -1098,7 +1098,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "248fc1df241f88db0c3d1540",
+              "personKey": "d55a40c5ab51984c07e909ec",
               "name": "김○○",
               "title": "",
               "duty": "",
@@ -1116,13 +1116,13 @@
           "fax": "",
           "people": [
             {
-              "personKey": "701d7a26ce27f03695089be2",
+              "personKey": "92305ee946a968faf29098e8",
               "name": "이○○",
               "title": "처장",
               "duty": "",
               "responsibilities": [],
               "recordType": "PERSON",
-              "extension": "041-630-5215",
+              "extension": "041-630-5211",
               "mobile": "",
               "externalNumber": false
             }
@@ -1134,7 +1134,7 @@
           "fax": "",
           "people": [
             {
-              "personKey": "2cb93ea65a94a1125edcf6e7",
+              "personKey": "507430d9ba2aee9abe73374b",
               "name": "김○○",
               "title": "팀장",
               "duty": "",
@@ -1155,7 +1155,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "a6e7566ca457f989d444ba95",
+              "personKey": "28aacfba5df67015c82cb668",
               "name": "진○○",
               "title": "",
               "duty": "",
@@ -1178,7 +1178,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "811c41814143671276c589e2",
+              "personKey": "82c19d9ed8f1a79f06c3ee90",
               "name": "박○○",
               "title": "",
               "duty": "",
@@ -1196,18 +1196,18 @@
           "fax": "",
           "people": [
             {
-              "personKey": "701d7a26ce27f03695089be2",
+              "personKey": "92305ee946a968faf29098e8",
               "name": "이○○",
               "title": "원장",
               "duty": "",
               "responsibilities": [],
               "recordType": "PERSON",
-              "extension": "041-630-5215",
+              "extension": "041-630-5211",
               "mobile": "",
               "externalNumber": false
             },
             {
-              "personKey": "cedeec34d307108bdb68041a",
+              "personKey": "46ab7ac24bc9273c762a2e5c",
               "name": "맹○○",
               "title": "부원장",
               "duty": "",
@@ -1222,7 +1222,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "a097c510f198566e4af9252d",
+              "personKey": "0efbe239decc625849987b93",
               "name": "황○○",
               "title": "계장",
               "duty": "",
@@ -1238,7 +1238,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "e1463196d5b758108bcff07a",
+              "personKey": "403e35c26846bea2d887666e",
               "name": "진○○",
               "title": "",
               "duty": "",
@@ -1253,7 +1253,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "c0e68b0aa2375702b971c9fe",
+              "personKey": "54ca1b90b32f3122ad0e073b",
               "name": "벌○○",
               "title": "",
               "duty": "",
@@ -1268,7 +1268,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "5477a8fb9f1c291a875350f2",
+              "personKey": "d191460ec3736a476d3daf28",
               "name": "한○○",
               "title": "",
               "duty": "",
@@ -1290,7 +1290,7 @@
           "fax": "",
           "people": [
             {
-              "personKey": "9851b82860cf3655f5249386",
+              "personKey": "2de2a106f2e7419cb3cb9338",
               "name": "백○○",
               "title": "센터장",
               "duty": "",
@@ -1301,7 +1301,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "e1463196d5b758108bcff07a",
+              "personKey": "403e35c26846bea2d887666e",
               "name": "진○○",
               "title": "",
               "duty": "",
@@ -1312,7 +1312,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "c0e68b0aa2375702b971c9fe",
+              "personKey": "54ca1b90b32f3122ad0e073b",
               "name": "벌○○",
               "title": "",
               "duty": "",
@@ -1330,7 +1330,7 @@
           "fax": "",
           "people": [
             {
-              "personKey": "6fc97f69a17f40bc60a4ac23",
+              "personKey": "92de109b66f33511ae5b2f0d",
               "name": "류○○",
               "title": "센터장",
               "duty": "",
@@ -1348,7 +1348,7 @@
           "fax": "",
           "people": [
             {
-              "personKey": "01433c67c5adcc0b0c790f60",
+              "personKey": "e896cff8927b8acda2a48b6e",
               "name": "김○○",
               "title": "팀장",
               "duty": "",
@@ -1367,7 +1367,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "e9954fdbba5f34c217f03c2f",
+              "personKey": "b1b9b4be39142c8d45b561d1",
               "name": "이○○",
               "title": "",
               "duty": "취업",
@@ -1393,7 +1393,7 @@
           "fax": "",
           "people": [
             {
-              "personKey": "01433c67c5adcc0b0c790f60",
+              "personKey": "e896cff8927b8acda2a48b6e",
               "name": "김○○",
               "title": "팀장",
               "duty": "",
@@ -1412,7 +1412,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "b5eba7caa42aaa8ecada04e2",
+              "personKey": "4ca0ee23029d1bb0cc9285bc",
               "name": "전○○",
               "title": "계장",
               "duty": "",
@@ -1438,7 +1438,7 @@
           "fax": "",
           "people": [
             {
-              "personKey": "6fc97f69a17f40bc60a4ac23",
+              "personKey": "92de109b66f33511ae5b2f0d",
               "name": "류○○",
               "title": "단장",
               "duty": "",
@@ -1456,7 +1456,7 @@
           "fax": "",
           "people": [
             {
-              "personKey": "32fdedf585481b987ce62c0a",
+              "personKey": "a28c2f3992bdd58bd51cbae8",
               "name": "고○○",
               "title": "팀장",
               "duty": "",
@@ -1473,7 +1473,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "99e6a9841987a0f5fb51bd81",
+              "personKey": "edfc5ea3f6a33a8830adbc99",
               "name": "김○○",
               "title": "계장",
               "duty": "",
@@ -1491,7 +1491,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "779a09f79bf98dd924474ce9",
+              "personKey": "78b12c3bec9cbc0ba0884963",
               "name": "한○○",
               "title": "",
               "duty": "혁신사업",
@@ -1509,7 +1509,7 @@
           "fax": "",
           "people": [
             {
-              "personKey": "3b824b0eb0d0a3b4a9eeec58",
+              "personKey": "a8434ccb9edd22bbde35e93f",
               "name": "김○○",
               "title": "",
               "duty": "",
@@ -1527,7 +1527,7 @@
           "fax": "",
           "people": [
             {
-              "personKey": "2d9cf5f0de27604f1b838637",
+              "personKey": "a2496106a385beb89419ab5f",
               "name": "윤○○",
               "title": "",
               "duty": "",
@@ -1545,7 +1545,7 @@
           "fax": "",
           "people": [
             {
-              "personKey": "036ded83ee22ab9acb972637",
+              "personKey": "b1e1eb12b5f5a40f68ab0502",
               "name": "김○○",
               "title": "센터장",
               "duty": "",
@@ -1556,7 +1556,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "3e9674561fb07e4f55fd6411",
+              "personKey": "36b083dc7aa2b358f033b27c",
               "name": "김○○",
               "title": "팀장",
               "duty": "",
@@ -1574,7 +1574,7 @@
           "fax": "",
           "people": [
             {
-              "personKey": "9f1263a971378ee878d3e50e",
+              "personKey": "6e88f84deed001491096661a",
               "name": "송○○",
               "title": "단장",
               "duty": "",
@@ -1592,7 +1592,7 @@
           "fax": "",
           "people": [
             {
-              "personKey": "32fdedf585481b987ce62c0a",
+              "personKey": "a28c2f3992bdd58bd51cbae8",
               "name": "고○○",
               "title": "팀장",
               "duty": "",
@@ -1603,7 +1603,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "99e6a9841987a0f5fb51bd81",
+              "personKey": "edfc5ea3f6a33a8830adbc99",
               "name": "김○○",
               "title": "계장",
               "duty": "",
@@ -1614,7 +1614,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "9b5bab96532cec20a08d4afd",
+              "personKey": "1a5172fad3944e1c05dba46c",
               "name": "이○○",
               "title": "",
               "duty": "",
@@ -1634,7 +1634,7 @@
           "fax": "",
           "people": [
             {
-              "personKey": "3fad3a0de016b8ed3017d629",
+              "personKey": "e6a829ae8731320f1a730bc4",
               "name": "남○○",
               "title": "단장",
               "duty": "",
@@ -1652,7 +1652,7 @@
           "fax": "",
           "people": [
             {
-              "personKey": "4d35c89840507bbf8984e54f",
+              "personKey": "4bbd039fc747f37c4a3ee259",
               "name": "조○○",
               "title": "부단장",
               "duty": "",
@@ -1663,7 +1663,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "9851b82860cf3655f5249386",
+              "personKey": "2de2a106f2e7419cb3cb9338",
               "name": "백○○",
               "title": "부단장",
               "duty": "",
@@ -1674,7 +1674,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "e647153d8c1291fe4b8b9d6a",
+              "personKey": "6cf1144573f52ca81cc6dce1",
               "name": "김○○",
               "title": "부단장",
               "duty": "",
@@ -1685,7 +1685,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "a1ca0cfd15888bad40c31426",
+              "personKey": "762665d427107abe34ebd988",
               "name": "정○○",
               "title": "팀장",
               "duty": "",
@@ -1696,7 +1696,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "e2110255da94759657a58f7b",
+              "personKey": "daa8322b5e419119aae6d84b",
               "name": "양○○",
               "title": "",
               "duty": "",
@@ -1707,7 +1707,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "2ffb44d57acbde95b346e5e9",
+              "personKey": "65d5053c3cce0598e7a1f518",
               "name": "이○○",
               "title": "",
               "duty": "",
@@ -1718,7 +1718,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "b2b3c9295eb0a0a6db8cf963",
+              "personKey": "a906ae613047f7b94b2e7e60",
               "name": "설○○",
               "title": "",
               "duty": "",
@@ -1731,12 +1731,103 @@
           ]
         },
         {
+          "major": "특성화사업단",
+          "minor": "",
+          "fax": "",
+          "people": [
+            {
+              "personKey": "e6a829ae8731320f1a730bc4",
+              "name": "남○○",
+              "title": "단장",
+              "duty": "",
+              "responsibilities": [],
+              "recordType": "PERSON",
+              "extension": "041-630-5170",
+              "mobile": "",
+              "externalNumber": false
+            }
+          ]
+        },
+        {
+          "major": "특성화사업단",
+          "minor": "특성화사업단",
+          "fax": "",
+          "people": [
+            {
+              "personKey": "762665d427107abe34ebd988",
+              "name": "정○○",
+              "title": "팀장",
+              "duty": "",
+              "responsibilities": [],
+              "recordType": "PERSON",
+              "extension": "041-630-2451",
+              "mobile": "",
+              "externalNumber": false
+            },
+            {
+              "personKey": "ff83074e38481e1847c32018",
+              "name": "윤○○",
+              "title": "부단장",
+              "duty": "",
+              "responsibilities": [],
+              "recordType": "PERSON",
+              "extension": "041-630-5244",
+              "mobile": "",
+              "externalNumber": false
+            },
+            {
+              "personKey": "0ab72cf1c7764ef8b7f7d8d1",
+              "name": "양○○",
+              "title": "부단장",
+              "duty": "",
+              "responsibilities": [],
+              "recordType": "PERSON",
+              "extension": "041-630-5289",
+              "mobile": "",
+              "externalNumber": false
+            },
+            {
+              "personKey": "daa8322b5e419119aae6d84b",
+              "name": "양○○",
+              "title": "",
+              "duty": "",
+              "responsibilities": [],
+              "recordType": "PERSON",
+              "extension": "041-630-2453",
+              "mobile": "",
+              "externalNumber": false
+            },
+            {
+              "personKey": "a906ae613047f7b94b2e7e60",
+              "name": "설○○",
+              "title": "",
+              "duty": "",
+              "responsibilities": [],
+              "recordType": "PERSON",
+              "extension": "041-630-2452",
+              "mobile": "",
+              "externalNumber": false
+            },
+            {
+              "personKey": "65d5053c3cce0598e7a1f518",
+              "name": "이○○",
+              "title": "",
+              "duty": "",
+              "responsibilities": [],
+              "recordType": "PERSON",
+              "extension": "041-630-2448",
+              "mobile": "",
+              "externalNumber": false
+            }
+          ]
+        },
+        {
           "major": "앵커사업단",
           "minor": "",
           "fax": "",
           "people": [
             {
-              "personKey": "6fc97f69a17f40bc60a4ac23",
+              "personKey": "92de109b66f33511ae5b2f0d",
               "name": "류○○",
               "title": "단장",
               "duty": "",
@@ -1757,7 +1848,7 @@
           "fax": "",
           "people": [
             {
-              "personKey": "701d7a26ce27f03695089be2",
+              "personKey": "92305ee946a968faf29098e8",
               "name": "이○○",
               "title": "부단장",
               "duty": "",
@@ -1766,12 +1857,12 @@
                 "- 성과관리 제반업무"
               ],
               "recordType": "PERSON",
-              "extension": "041-630-5215",
+              "extension": "041-630-5211",
               "mobile": "",
               "externalNumber": false
             },
             {
-              "personKey": "32fdedf585481b987ce62c0a",
+              "personKey": "a28c2f3992bdd58bd51cbae8",
               "name": "고○○",
               "title": "팀장",
               "duty": "",
@@ -1782,7 +1873,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "99e6a9841987a0f5fb51bd81",
+              "personKey": "edfc5ea3f6a33a8830adbc99",
               "name": "김○○",
               "title": "계장",
               "duty": "",
@@ -1793,7 +1884,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "9df37b3f5bb7658e6cc19283",
+              "personKey": "3850a90ee064a6c502c80e11",
               "name": "하○○",
               "title": "",
               "duty": "",
@@ -1804,7 +1895,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "704ca97fb5477d77093c78fe",
+              "personKey": "d24a5eb8d8ba2a52ef2acf98",
               "name": "김○○",
               "title": "",
               "duty": "",
@@ -1815,7 +1906,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "46a1e76ec652181b0bfc7b60",
+              "personKey": "db9533c799c006c87231a43c",
               "name": "이○○",
               "title": "",
               "duty": "",
@@ -1833,7 +1924,7 @@
           "fax": "",
           "people": [
             {
-              "personKey": "9f1263a971378ee878d3e50e",
+              "personKey": "6e88f84deed001491096661a",
               "name": "송○○",
               "title": "부단장",
               "duty": "",
@@ -1846,7 +1937,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "d89b8603f12acb0743df4a1e",
+              "personKey": "e43a4add2ee4cdef7cfc4c13",
               "name": "한○○",
               "title": "부단장",
               "duty": "",
@@ -1859,7 +1950,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "9df37b3f5bb7658e6cc19283",
+              "personKey": "3850a90ee064a6c502c80e11",
               "name": "하○○",
               "title": "",
               "duty": "",
@@ -1870,7 +1961,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "9b5bab96532cec20a08d4afd",
+              "personKey": "1a5172fad3944e1c05dba46c",
               "name": "이○○",
               "title": "",
               "duty": "",
@@ -1881,7 +1972,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "0ffcd400937f94960d96b191",
+              "personKey": "6963639433a3a56b99a3f02b",
               "name": "이○○",
               "title": "",
               "duty": "",
@@ -1892,7 +1983,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "a94ec3406b81f5954bdf3301",
+              "personKey": "535652e8e90b02fecf69e4d3",
               "name": "김○○",
               "title": "",
               "duty": "",
@@ -1903,7 +1994,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "5e3891e4afc842145bb35877",
+              "personKey": "eb25fc878ef1524470054068",
               "name": "손○○",
               "title": "",
               "duty": "",
@@ -1921,7 +2012,7 @@
           "fax": "",
           "people": [
             {
-              "personKey": "06351287f457d3af6f7bebab",
+              "personKey": "8656cad8b647de2a448b4a13",
               "name": "이○○",
               "title": "부단장",
               "duty": "",
@@ -1934,7 +2025,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "704ca97fb5477d77093c78fe",
+              "personKey": "d24a5eb8d8ba2a52ef2acf98",
               "name": "김○○",
               "title": "",
               "duty": "",
@@ -1945,7 +2036,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "62229ef2f2f4ba813a9c3891",
+              "personKey": "44a6c831d3ff16507526302d",
               "name": "이○○",
               "title": "",
               "duty": "",
@@ -1956,7 +2047,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "d10630e95f650108135bdb03",
+              "personKey": "869d6189cfc328a693bbea15",
               "name": "이○○",
               "title": "",
               "duty": "",
@@ -1967,7 +2058,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "d3e0c8894992aa8d906e2a4a",
+              "personKey": "c719871d2f37a7ebfb5f8e30",
               "name": "정○○",
               "title": "",
               "duty": "",
@@ -1985,7 +2076,7 @@
           "fax": "",
           "people": [
             {
-              "personKey": "f5a6f7c8c33436fc20c0cb7e",
+              "personKey": "6daf00deddada910ff1ca96f",
               "name": "양○○",
               "title": "부단장",
               "duty": "",
@@ -1999,7 +2090,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "d3ac1dc929f1c9dec6be8b89",
+              "personKey": "47fc36e0a0e711a202024f40",
               "name": "김○○",
               "title": "",
               "duty": "",
@@ -2010,7 +2101,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "93e86c6f115937add4ee9e8a",
+              "personKey": "9c1430325c3801969e234b00",
               "name": "이○○",
               "title": "",
               "duty": "",
@@ -2023,12 +2114,30 @@
           ]
         },
         {
+          "major": "지역기업협업센터",
+          "minor": "",
+          "fax": "",
+          "people": [
+            {
+              "personKey": "92de109b66f33511ae5b2f0d",
+              "name": "류○○",
+              "title": "센터장",
+              "duty": "",
+              "responsibilities": [],
+              "recordType": "PERSON",
+              "extension": "041-630-5160",
+              "mobile": "",
+              "externalNumber": false
+            }
+          ]
+        },
+        {
           "major": "AID전환혁신센터",
           "minor": "",
           "fax": "",
           "people": [
             {
-              "personKey": "c0ad977246c7d3a5004a12c4",
+              "personKey": "20485aea021c5044f04a72a1",
               "name": "오○○",
               "title": "센터장",
               "duty": "",
@@ -2049,7 +2158,7 @@
           "fax": "",
           "people": [
             {
-              "personKey": "3e9674561fb07e4f55fd6411",
+              "personKey": "36b083dc7aa2b358f033b27c",
               "name": "김○○",
               "title": "팀장",
               "duty": "",
@@ -2063,7 +2172,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "10ee402e916b4f4ab8c43cf5",
+              "personKey": "9d05e06237e0bff4cfcc395e",
               "name": "이○○",
               "title": "",
               "duty": "",
@@ -2077,7 +2186,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "9579553c9d800586fa8175c9",
+              "personKey": "e8d327ba62a54572b11d581e",
               "name": "박○○",
               "title": "",
               "duty": "",
@@ -2097,7 +2206,7 @@
           "fax": "",
           "people": [
             {
-              "personKey": "701d7a26ce27f03695089be2",
+              "personKey": "92305ee946a968faf29098e8",
               "name": "이○○",
               "title": "단장",
               "duty": "",
@@ -2115,7 +2224,7 @@
           "fax": "",
           "people": [
             {
-              "personKey": "f5a6f7c8c33436fc20c0cb7e",
+              "personKey": "6daf00deddada910ff1ca96f",
               "name": "양○○",
               "title": "원장",
               "duty": "",
@@ -2133,7 +2242,7 @@
           "fax": "",
           "people": [
             {
-              "personKey": "1692a2baea302392618eb0ef",
+              "personKey": "f4f41c375792ea5754b39b69",
               "name": "권○○",
               "title": "팀장",
               "duty": "",
@@ -2147,7 +2256,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "872525defbcf1425afc5bc93",
+              "personKey": "6e0782e6e6af8bd1cc624654",
               "name": "양○○",
               "title": "",
               "duty": "",
@@ -2161,7 +2270,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "f19816214cbdc570b166eff3",
+              "personKey": "5fe4888954b6027b2b7ac476",
               "name": "정○○",
               "title": "",
               "duty": "조교",
@@ -2183,7 +2292,7 @@
           "fax": "",
           "people": [
             {
-              "personKey": "1ccdb08bd08e5f9d7252c931",
+              "personKey": "47e6331c9b9c800be055a21f",
               "name": "조○○",
               "title": "팀장",
               "duty": "",
@@ -2200,7 +2309,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "a097c510f198566e4af9252d",
+              "personKey": "0efbe239decc625849987b93",
               "name": "황○○",
               "title": "계장",
               "duty": "",
@@ -2211,7 +2320,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "ef74ad19c003c69eab708654",
+              "personKey": "e6548a98ab15a1e57f2eefed",
               "name": "오○○",
               "title": "",
               "duty": "조교",
@@ -2229,7 +2338,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "03c53af08b131af1017e282e",
+              "personKey": "d05a6c6060bdfa15183c2452",
               "name": "윤○○",
               "title": "",
               "duty": "Maker Space조교",
@@ -2250,7 +2359,7 @@
           "fax": "",
           "people": [
             {
-              "personKey": "f5a6f7c8c33436fc20c0cb7e",
+              "personKey": "6daf00deddada910ff1ca96f",
               "name": "양○○",
               "title": "원장",
               "duty": "",
@@ -2261,7 +2370,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "e2110255da94759657a58f7b",
+              "personKey": "daa8322b5e419119aae6d84b",
               "name": "양○○",
               "title": "",
               "duty": "",
@@ -2272,7 +2381,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "03c53af08b131af1017e282e",
+              "personKey": "d05a6c6060bdfa15183c2452",
               "name": "윤○○",
               "title": "",
               "duty": "조교",
@@ -2290,7 +2399,7 @@
           "fax": "",
           "people": [
             {
-              "personKey": "f5a6f7c8c33436fc20c0cb7e",
+              "personKey": "6daf00deddada910ff1ca96f",
               "name": "양○○",
               "title": "국장",
               "duty": "",
@@ -2301,7 +2410,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "3df85d69e945149ebf6a2e3c",
+              "personKey": "911f140b5eb166107295fcc5",
               "name": "김○○",
               "title": "",
               "duty": "",
@@ -2319,7 +2428,7 @@
           "fax": "",
           "people": [
             {
-              "personKey": "3d7a085689e8fe90a8ea86c0",
+              "personKey": "d565f6bf60bde48888b0f080",
               "name": "전○○",
               "title": "센터장",
               "duty": "",
@@ -2330,7 +2439,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "812df93c00c35b252393eab3",
+              "personKey": "25a851f8b574dc1d0b8b8fb3",
               "name": "임○○",
               "title": "팀장",
               "duty": "",
@@ -2344,7 +2453,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "725b6098d4dfa5df7543ddb0",
+              "personKey": "56a76f452af1e5b387f18244",
               "name": "최○○",
               "title": "",
               "duty": "상담사",
@@ -2366,7 +2475,7 @@
           "fax": "",
           "people": [
             {
-              "personKey": "415ac2c0b2c5a0230a0b3f87",
+              "personKey": "19da7fa771c12d427daf25a3",
               "name": "임○○",
               "title": "본부장",
               "duty": "",
@@ -2377,7 +2486,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "812df93c00c35b252393eab3",
+              "personKey": "25a851f8b574dc1d0b8b8fb3",
               "name": "임○○",
               "title": "팀장",
               "duty": "",
@@ -2401,7 +2510,7 @@
           "fax": "",
           "people": [
             {
-              "personKey": "e5d514fef30fe56ec5cbbbc6",
+              "personKey": "2e25d74e152eac7fadfe06ed",
               "name": "조○○",
               "title": "학과장",
               "duty": "",
@@ -2412,7 +2521,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "06351287f457d3af6f7bebab",
+              "personKey": "8656cad8b647de2a448b4a13",
               "name": "이○○",
               "title": "교무학과장",
               "duty": "",
@@ -2423,7 +2532,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "2905de9c421e2305ea890225",
+              "personKey": "f3d0a6e6f4c553781bb827a0",
               "name": "김○○",
               "title": "실습학과장",
               "duty": "",
@@ -2434,7 +2543,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "1bf04630cae7a5b12609a68f",
+              "personKey": "ec7294c6db79ccee03a5e83e",
               "name": "김○○",
               "title": "",
               "duty": "",
@@ -2445,7 +2554,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "036ded83ee22ab9acb972637",
+              "personKey": "b1e1eb12b5f5a40f68ab0502",
               "name": "김○○",
               "title": "",
               "duty": "",
@@ -2456,7 +2565,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "c5d28fb213b5e3bceac99fc0",
+              "personKey": "61073c359e51afd6090447d0",
               "name": "두○○",
               "title": "",
               "duty": "",
@@ -2467,7 +2576,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "ef8a033cd59cbfc3499af542",
+              "personKey": "fd8b0412bccf50671ee53286",
               "name": "문○○",
               "title": "",
               "duty": "",
@@ -2478,7 +2587,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "ca7a557106b3f92c7e3c122f",
+              "personKey": "6d8b776d6600d1939e669c14",
               "name": "박○○",
               "title": "",
               "duty": "",
@@ -2489,7 +2598,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "e28f3257016b8f4a47bf457f",
+              "personKey": "f64968a0f42823fdddd7167d",
               "name": "배○○",
               "title": "",
               "duty": "",
@@ -2500,7 +2609,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "aabb416446a09e870da4406d",
+              "personKey": "db9a85647b12a0ff59440d5f",
               "name": "신○○",
               "title": "",
               "duty": "",
@@ -2511,7 +2620,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "61804492f28b8969100bef53",
+              "personKey": "5752e11c071ea42ced57928c",
               "name": "안○○",
               "title": "",
               "duty": "",
@@ -2522,7 +2631,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "bdd80f50b6376784304d25f9",
+              "personKey": "0bf65f29fa582386fa04a56f",
               "name": "유○○",
               "title": "",
               "duty": "",
@@ -2533,7 +2642,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "556db9aa59e6cc55e022b6d8",
+              "personKey": "9303885ea9334a630affa431",
               "name": "이○○",
               "title": "",
               "duty": "",
@@ -2544,7 +2653,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "415ac2c0b2c5a0230a0b3f87",
+              "personKey": "19da7fa771c12d427daf25a3",
               "name": "임○○",
               "title": "",
               "duty": "",
@@ -2555,7 +2664,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "c21e533d06f39b21719aabae",
+              "personKey": "69bdf30b27e36b1b45766c79",
               "name": "임○○",
               "title": "",
               "duty": "",
@@ -2566,7 +2675,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "7eb45ba8ebb0a5b07c6b6cae",
+              "personKey": "8274be0b28f5aa883626bd60",
               "name": "장○○",
               "title": "",
               "duty": "",
@@ -2577,7 +2686,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "6527fbd8083c013b4d2af85d",
+              "personKey": "c09e40c5c0f6c55c490b5882",
               "name": "정○○",
               "title": "",
               "duty": "",
@@ -2588,7 +2697,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "ffef70cd3f39230b15f20fa4",
+              "personKey": "1e3eed31bc010f6de18e7475",
               "name": "조○○",
               "title": "",
               "duty": "",
@@ -2599,7 +2708,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "4d35c89840507bbf8984e54f",
+              "personKey": "4bbd039fc747f37c4a3ee259",
               "name": "조○○",
               "title": "",
               "duty": "",
@@ -2610,7 +2719,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "8708755ed53a0a0595b304cc",
+              "personKey": "d178e587e715c5ad632c72eb",
               "name": "지○○",
               "title": "",
               "duty": "",
@@ -2621,7 +2730,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "d89b8603f12acb0743df4a1e",
+              "personKey": "e43a4add2ee4cdef7cfc4c13",
               "name": "한○○",
               "title": "",
               "duty": "",
@@ -2632,7 +2741,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "01c91f9161cb4f999ad474fc",
+              "personKey": "b34dc676b432a8a4288a29a3",
               "name": "김○○",
               "title": "",
               "duty": "초빙",
@@ -2643,7 +2752,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "36e7352995dd6cf7065a26e6",
+              "personKey": "3a50a5936853936d37176541",
               "name": "박○○",
               "title": "",
               "duty": "초빙",
@@ -2654,7 +2763,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "3dfbfac2cc4fccfa64f8d4d3",
+              "personKey": "856b711ddbabb73cf93e3f2d",
               "name": "장○○",
               "title": "",
               "duty": "초빙",
@@ -2665,7 +2774,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "9bee24ccd76a3f3023c29c40",
+              "personKey": "021c15ee6acafd684e7ee951",
               "name": "정○○",
               "title": "",
               "duty": "초빙",
@@ -2676,7 +2785,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "8405c609eb49e0957f980a26",
+              "personKey": "fde051a898f7012c9eb8bbe3",
               "name": "박○○",
               "title": "",
               "duty": "초빙",
@@ -2687,7 +2796,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "ceda50dd8f9e5f70818f8d5e",
+              "personKey": "3d06dce52d9fb932323a370e",
               "name": "박○○",
               "title": "",
               "duty": "초빙",
@@ -2698,7 +2807,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "17442b8ff75e890ab106ffbb",
+              "personKey": "bb302c44e186a847ad97c920",
               "name": "백○○",
               "title": "",
               "duty": "초빙",
@@ -2709,7 +2818,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "a963f4b762ea620c34b7704f",
+              "personKey": "a66b1b8b69704fe623b47190",
               "name": "안○○",
               "title": "",
               "duty": "초빙",
@@ -2720,7 +2829,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "e1a079f2fe5d2ad9627ef77b",
+              "personKey": "b54c848cbda66a68c0bc0a25",
               "name": "이○○",
               "title": "",
               "duty": "초빙",
@@ -2731,7 +2840,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "79ce2b63d9e3b7571c04050e",
+              "personKey": "f86c8a1fe6461c3b0d910e0b",
               "name": "정○○",
               "title": "",
               "duty": "초빙",
@@ -2742,7 +2851,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "5df53489dbd9d786877d4e71",
+              "personKey": "ac358e271ce4bcfc1153b369",
               "name": "이○○",
               "title": "",
               "duty": "행정",
@@ -2753,7 +2862,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "cc454595caf9713264a517d4",
+              "personKey": "ee7ade08bb0e85c85d8695dd",
               "name": "이○○",
               "title": "",
               "duty": "행정",
@@ -2764,7 +2873,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "41971c3c644000fcd6144af4",
+              "personKey": "8ac7d4ca9598a7357fd043bd",
               "name": "송○○",
               "title": "",
               "duty": "행정",
@@ -2775,7 +2884,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "248fc1df241f88db0c3d1540",
+              "personKey": "d55a40c5ab51984c07e909ec",
               "name": "김○○",
               "title": "",
               "duty": "행정",
@@ -2786,7 +2895,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "f1d1a44f76171087ef59bc15",
+              "personKey": "34cedef5229e7df00e23c135",
               "name": "신○○",
               "title": "",
               "duty": "조교",
@@ -2797,7 +2906,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "71ac8cb5f487302f4d157257",
+              "personKey": "dd29b820ab7d2a546eedb7e9",
               "name": "최○○",
               "title": "",
               "duty": "조교",
@@ -2815,7 +2924,7 @@
           "fax": "",
           "people": [
             {
-              "personKey": "c5d28fb213b5e3bceac99fc0",
+              "personKey": "61073c359e51afd6090447d0",
               "name": "두○○",
               "title": "센터장",
               "duty": "",
@@ -2833,7 +2942,7 @@
           "fax": "",
           "people": [
             {
-              "personKey": "7c722e5e3cb0aec1b0963198",
+              "personKey": "0ab72cf1c7764ef8b7f7d8d1",
               "name": "양○○",
               "title": "계열장",
               "duty": "",
@@ -2844,7 +2953,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "523d46e38988111ecaa44e01",
+              "personKey": "8bdec8d3363b08b9ca347af1",
               "name": "최○○",
               "title": "서양식전공장",
               "duty": "",
@@ -2855,7 +2964,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "3d7a085689e8fe90a8ea86c0",
+              "personKey": "d565f6bf60bde48888b0f080",
               "name": "전○○",
               "title": "일식전공장",
               "duty": "",
@@ -2866,7 +2975,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "6096dbc3b1ebc6e06a0d26a4",
+              "personKey": "17ab1cb8375e5f3006591ee6",
               "name": "이○○",
               "title": "중식전공장",
               "duty": "",
@@ -2877,7 +2986,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "7c722e5e3cb0aec1b0963198",
+              "personKey": "0ab72cf1c7764ef8b7f7d8d1",
               "name": "양○○",
               "title": "한식전공장",
               "duty": "",
@@ -2888,7 +2997,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "455cedde3d6c478f8ae9d4ff",
+              "personKey": "ab24004a400464f68613e068",
               "name": "강○○",
               "title": "",
               "duty": "",
@@ -2899,7 +3008,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "91054e934b80b50eab4d677c",
+              "personKey": "0b4d5a900f13ef357a39ec60",
               "name": "고○○",
               "title": "",
               "duty": "",
@@ -2910,7 +3019,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "003c9a48dafee681d80dce80",
+              "personKey": "6e80c91a6cfb75ba748835f1",
               "name": "김○○",
               "title": "",
               "duty": "",
@@ -2921,7 +3030,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "f000b986d6225f5731b6630c",
+              "personKey": "ef8c11323b3d86652d1576d9",
               "name": "김○○",
               "title": "",
               "duty": "",
@@ -2932,7 +3041,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "39c110ce838411e27c93ad05",
+              "personKey": "de11d5ab7a2c2f2944901860",
               "name": "조○○",
               "title": "",
               "duty": "",
@@ -2943,7 +3052,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "a88f1dbcafcc2481fe902fb3",
+              "personKey": "5046afcb0bf792528c0de425",
               "name": "권○○",
               "title": "",
               "duty": "한식조교",
@@ -2954,7 +3063,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "19cfe715fe10b6c4107d1948",
+              "personKey": "387a9a0deeea02fea6795cdd",
               "name": "박○○",
               "title": "",
               "duty": "서양∙중식조교",
@@ -2965,7 +3074,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "e69d398851e483ff6d787deb",
+              "personKey": "077826cde887a7040cd578d4",
               "name": "전○○",
               "title": "",
               "duty": "일식조교",
@@ -2983,7 +3092,7 @@
           "fax": "",
           "people": [
             {
-              "personKey": "7e7df2fd854187217b9685d2",
+              "personKey": "ff83074e38481e1847c32018",
               "name": "윤○○",
               "title": "학과장",
               "duty": "",
@@ -2994,7 +3103,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "48c607811ade711bd6c2c7ab",
+              "personKey": "15a3a885bfab4e7025a1d7b5",
               "name": "김○○",
               "title": "",
               "duty": "",
@@ -3005,7 +3114,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "e099e0ec12e9315120f88a02",
+              "personKey": "79d115f5888f35c12a76945d",
               "name": "김○○",
               "title": "",
               "duty": "",
@@ -3016,7 +3125,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "e436ab8333a351e4159e600a",
+              "personKey": "877e276318370264c206c6a0",
               "name": "김○○",
               "title": "",
               "duty": "베이커리카페과",
@@ -3027,7 +3136,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "d950be38efc52343702bf46b",
+              "personKey": "cc917640907503cb9f60f673",
               "name": "김○○",
               "title": "",
               "duty": "",
@@ -3038,7 +3147,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "db463fa72279d41c50037082",
+              "personKey": "2cb09f4999ebfc039dcd4ab3",
               "name": "유○○",
               "title": "",
               "duty": "",
@@ -3049,7 +3158,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "f041492aa0669a15724bfd3e",
+              "personKey": "04bb7dd8de53b5386dc9247d",
               "name": "이○○",
               "title": "",
               "duty": "",
@@ -3060,7 +3169,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "d2f7124c3895722549059430",
+              "personKey": "fd8296934b17ee651bccd6b0",
               "name": "이○○",
               "title": "",
               "duty": "",
@@ -3071,7 +3180,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "860443dab24adefb16340284",
+              "personKey": "d543853b5179c49aa79f0299",
               "name": "정○○",
               "title": "",
               "duty": "",
@@ -3082,7 +3191,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "5ef095c3abb03b0414bf0af8",
+              "personKey": "aff4c7408388edb073965f8a",
               "name": "한○○",
               "title": "",
               "duty": "",
@@ -3093,7 +3202,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "63ca730f1f5cbfb1d3ffd063",
+              "personKey": "a9225d5eaf71e1ab6e51c745",
               "name": "김○○",
               "title": "",
               "duty": "초빙",
@@ -3104,7 +3213,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "627205aa70d28bd12fc46b96",
+              "personKey": "818fe7ff3328d208fbfeb451",
               "name": "김○○",
               "title": "",
               "duty": "초빙",
@@ -3115,7 +3224,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "20fb28f272d92bc1dde64eb4",
+              "personKey": "b21ba54d6b53280466a6aebe",
               "name": "권○○",
               "title": "",
               "duty": "조교",
@@ -3126,7 +3235,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "35c98e411d17fd441be5adb0",
+              "personKey": "1078717e728f77e772f4c401",
               "name": "박○○",
               "title": "",
               "duty": "조교",
@@ -3137,7 +3246,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "1c905031bf141238e75b5b0f",
+              "personKey": "6aed5ab0a44cda5db23191e0",
               "name": "배○○",
               "title": "",
               "duty": "조교",
@@ -3155,7 +3264,7 @@
           "fax": "",
           "people": [
             {
-              "personKey": "e20935e9ae8a0e8baa6f94f8",
+              "personKey": "c531bfe43a6106bc0f97f02d",
               "name": "박○○",
               "title": "학과장",
               "duty": "",
@@ -3166,7 +3275,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "a0902b8517a84dccabf27355",
+              "personKey": "149922a83668fb38688d862e",
               "name": "천○○",
               "title": "",
               "duty": "",
@@ -3177,7 +3286,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "d1b1d20a995bce1b1aa1abda",
+              "personKey": "b8fb9510358a1104591be45c",
               "name": "이○○",
               "title": "",
               "duty": "조교",
@@ -3195,7 +3304,7 @@
           "fax": "",
           "people": [
             {
-              "personKey": "8794ab96ce9f8cef6eaddda7",
+              "personKey": "0c220a8a609d4ebe0b743d10",
               "name": "이○○",
               "title": "학과장",
               "duty": "",
@@ -3206,7 +3315,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "99610173c871679bc93c6dff",
+              "personKey": "bfcf696b20837c94adb49498",
               "name": "박○○",
               "title": "",
               "duty": "",
@@ -3217,7 +3326,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "83d7bf0b9eba220d69be6ec0",
+              "personKey": "3c6c31d365e695f31c9f65f8",
               "name": "이○○",
               "title": "",
               "duty": "",
@@ -3228,7 +3337,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "6f4e59eb06ba386b2e44994e",
+              "personKey": "7422bdf1e5d8ac76602124a2",
               "name": "이○○",
               "title": "",
               "duty": "초빙",
@@ -3239,7 +3348,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "8c9734b95dbb672c53ca1e9a",
+              "personKey": "36d72a33d313458cb714834e",
               "name": "조○○",
               "title": "",
               "duty": "조교",
@@ -3257,7 +3366,7 @@
           "fax": "",
           "people": [
             {
-              "personKey": "701d7a26ce27f03695089be2",
+              "personKey": "92305ee946a968faf29098e8",
               "name": "이○○",
               "title": "학과장",
               "duty": "",
@@ -3268,7 +3377,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "b7b00d757c4d2030fb31bd5a",
+              "personKey": "5e145890b70e34a480418242",
               "name": "이○○",
               "title": "",
               "duty": "",
@@ -3279,7 +3388,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "d10630e95f650108135bdb03",
+              "personKey": "869d6189cfc328a693bbea15",
               "name": "이○○",
               "title": "",
               "duty": "조교",
@@ -3297,7 +3406,7 @@
           "fax": "",
           "people": [
             {
-              "personKey": "1b9ebef36362d4094e1a0fd1",
+              "personKey": "6c380e67433abc2e7c7fedfb",
               "name": "권○○",
               "title": "학과장",
               "duty": "",
@@ -3308,7 +3417,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "b0e836bcc89b90ecf7e36ddf",
+              "personKey": "8f17e5807298dc2c8ae724be",
               "name": "김○○",
               "title": "",
               "duty": "",
@@ -3319,7 +3428,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "5c2eee8fc7fe7ba22f42f452",
+              "personKey": "c6cc6e86956de883210849d3",
               "name": "최○○",
               "title": "",
               "duty": "",
@@ -3330,7 +3439,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "7f9f2c6646b9123035fa941b",
+              "personKey": "e3b228a3d40d14dc7c9a3990",
               "name": "신○○",
               "title": "",
               "duty": "조교",
@@ -3348,7 +3457,7 @@
           "fax": "",
           "people": [
             {
-              "personKey": "9a172258f9de441ce6132596",
+              "personKey": "c720e25e620805c5d59a8e83",
               "name": "김○○",
               "title": "학과장",
               "duty": "",
@@ -3359,7 +3468,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "6fc97f69a17f40bc60a4ac23",
+              "personKey": "92de109b66f33511ae5b2f0d",
               "name": "류○○",
               "title": "",
               "duty": "",
@@ -3370,7 +3479,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "fa01dca486913e2f4414d07a",
+              "personKey": "9abea6594ffe9b33347ec835",
               "name": "박○○",
               "title": "",
               "duty": "",
@@ -3381,7 +3490,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "9f1263a971378ee878d3e50e",
+              "personKey": "6e88f84deed001491096661a",
               "name": "송○○",
               "title": "",
               "duty": "",
@@ -3392,7 +3501,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "5f2f537f397469675c890f5b",
+              "personKey": "79d8a03b40797e056ea96fb6",
               "name": "정○○",
               "title": "",
               "duty": "",
@@ -3403,7 +3512,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "ce85114ccb85c3c59eeeeec2",
+              "personKey": "6b248198b5830706c290b32c",
               "name": "이○○",
               "title": "",
               "duty": "조교",
@@ -3414,7 +3523,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "3d8f7c5ded8f64c12620b90e",
+              "personKey": "36e873882bf043bae9aa46b6",
               "name": "최○○",
               "title": "",
               "duty": "조교",
@@ -3432,7 +3541,7 @@
           "fax": "",
           "people": [
             {
-              "personKey": "d19e7720ef98026caebaa290",
+              "personKey": "d01975eb3985f14efcbb9bfe",
               "name": "김○○",
               "title": "학과장",
               "duty": "",
@@ -3443,7 +3552,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "ad6f0367ec6616ad7ee79480",
+              "personKey": "5fe02f6285cbf4845843903b",
               "name": "강○○",
               "title": "",
               "duty": "조교",
@@ -3461,7 +3570,7 @@
           "fax": "",
           "people": [
             {
-              "personKey": "6b5c1b542fb39b274cb80e1b",
+              "personKey": "1c563b64a33e9bcb68bdcfc6",
               "name": "김○○",
               "title": "학과장",
               "duty": "",
@@ -3472,7 +3581,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "dc1e14b43fa840a8f78c8531",
+              "personKey": "63e06b5960b25fcbe5cacf9c",
               "name": "김○○",
               "title": "",
               "duty": "",
@@ -3483,7 +3592,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "1d76b27074e92c83fe395aad",
+              "personKey": "4f380c7252832b0015a10794",
               "name": "이○○",
               "title": "",
               "duty": "",
@@ -3494,7 +3603,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "13d5961eb17ea00ebd3b0d2c",
+              "personKey": "b1bb3369f1244a9b7a84dc26",
               "name": "최○○",
               "title": "",
               "duty": "조교",
@@ -3512,7 +3621,7 @@
           "fax": "",
           "people": [
             {
-              "personKey": "26f51a484fcf5b0a7693b6ca",
+              "personKey": "b91ebc3ec3d25003101f4897",
               "name": "박○○",
               "title": "학과장",
               "duty": "",
@@ -3523,7 +3632,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "e647153d8c1291fe4b8b9d6a",
+              "personKey": "6cf1144573f52ca81cc6dce1",
               "name": "김○○",
               "title": "",
               "duty": "",
@@ -3534,7 +3643,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "3fad3a0de016b8ed3017d629",
+              "personKey": "e6a829ae8731320f1a730bc4",
               "name": "남○○",
               "title": "",
               "duty": "",
@@ -3545,7 +3654,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "3ceed19b1a9db574916a79a7",
+              "personKey": "f97db28a693bbb7160bae95c",
               "name": "신○○",
               "title": "",
               "duty": "",
@@ -3556,7 +3665,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "c0ad977246c7d3a5004a12c4",
+              "personKey": "20485aea021c5044f04a72a1",
               "name": "오○○",
               "title": "",
               "duty": "",
@@ -3567,7 +3676,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "b090423fbf2b90f8c6ae5e56",
+              "personKey": "5e3db0266295de49e826a17f",
               "name": "정○○",
               "title": "",
               "duty": "",
@@ -3578,7 +3687,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "41f93f967be1a21dee388712",
+              "personKey": "4c80ab68272a8e8d07bca61c",
               "name": "홍○○",
               "title": "",
               "duty": "",
@@ -3589,7 +3698,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "d24c5bcc4e3443e52905390a",
+              "personKey": "382024148565dcf7de215d89",
               "name": "김○○",
               "title": "",
               "duty": "조교",
@@ -3607,7 +3716,7 @@
           "fax": "",
           "people": [
             {
-              "personKey": "7968ed389724f9580ea1078c",
+              "personKey": "714a94ccd54b1f86fb1474dd",
               "name": "박○○",
               "title": "학과장",
               "duty": "",
@@ -3618,7 +3727,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "2ddfb5863efd7e680d0989c2",
+              "personKey": "1f862e21de3e0a9fe878f523",
               "name": "지○○",
               "title": "",
               "duty": "조교",
@@ -3636,7 +3745,7 @@
           "fax": "",
           "people": [
             {
-              "personKey": "4efe878349bfd6f071323969",
+              "personKey": "df77dc66a8291ea39389fa56",
               "name": "박○○",
               "title": "학과장",
               "duty": "",
@@ -3647,7 +3756,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "a80fdcfec6366d6afd1d8314",
+              "personKey": "c2b5064680033b60867a30b9",
               "name": "박○○",
               "title": "",
               "duty": "",
@@ -3658,7 +3767,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "57194d40104fbc171e6c2683",
+              "personKey": "9bef0b520ea750423f6249d3",
               "name": "장○○",
               "title": "",
               "duty": "",
@@ -3669,7 +3778,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "6a428ead1d73facbbf75a7a4",
+              "personKey": "fbfa871a7e55b2d2861f2a50",
               "name": "한○○",
               "title": "",
               "duty": "",
@@ -3680,7 +3789,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "65ab044419be0a3ecdfac95a",
+              "personKey": "15d2789027a065cebf5671ac",
               "name": "장○○",
               "title": "",
               "duty": "조교",
@@ -3698,7 +3807,7 @@
           "fax": "",
           "people": [
             {
-              "personKey": "b8b1d931061323f0a8c47905",
+              "personKey": "29e595a439844213b5d8de30",
               "name": "이○○",
               "title": "학과장",
               "duty": "",
@@ -3709,7 +3818,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "9851b82860cf3655f5249386",
+              "personKey": "2de2a106f2e7419cb3cb9338",
               "name": "백○○",
               "title": "",
               "duty": "",
@@ -3720,7 +3829,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "54dd22d483aa5cdec2a32543",
+              "personKey": "019005f693e6c2f1c2e71842",
               "name": "김○○",
               "title": "",
               "duty": "조교",
@@ -3738,7 +3847,7 @@
           "fax": "",
           "people": [
             {
-              "personKey": "0482c1c7def8d2f522843b6a",
+              "personKey": "3f244ad0d4b891c0658e9abc",
               "name": "최○○",
               "title": "학과장",
               "duty": "",
@@ -3749,7 +3858,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "d1257e5294388aa953f913e9",
+              "personKey": "b36d4febd75cc4cbdb8ac8e2",
               "name": "김○○",
               "title": "",
               "duty": "조교",
@@ -3767,7 +3876,7 @@
           "fax": "",
           "people": [
             {
-              "personKey": "1d84a6c1bea95967ec055373",
+              "personKey": "111de7eefbdae5195a4eec01",
               "name": "송○○",
               "title": "학과장",
               "duty": "",
@@ -3778,7 +3887,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "a9b96c36ac4b86b13a9c7107",
+              "personKey": "e3fcf486272b7a927016aeb9",
               "name": "김○○",
               "title": "",
               "duty": "조교",
@@ -3796,7 +3905,7 @@
           "fax": "",
           "people": [
             {
-              "personKey": "ddd4bb9568518999bc188a29",
+              "personKey": "42304c53af6e33e2c0d25001",
               "name": "최○○",
               "title": "학과장",
               "duty": "",
@@ -3807,7 +3916,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "b34c5ed047db7b70198a7836",
+              "personKey": "7dbf5237223b322fb5f984fd",
               "name": "이○○",
               "title": "",
               "duty": "",
@@ -3818,7 +3927,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "e6acf72453b7782bf3db1339",
+              "personKey": "9640cd50bb3085c5f8725e6c",
               "name": "장○○",
               "title": "",
               "duty": "조교",
@@ -3836,7 +3945,7 @@
           "fax": "",
           "people": [
             {
-              "personKey": "459a26ed82d3f63686b90167",
+              "personKey": "daa0e1c1da12fe69bac5fe22",
               "name": "양○○",
               "title": "학과장",
               "duty": "",
@@ -3847,7 +3956,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "095980d009b7120b49be4884",
+              "personKey": "660b0ac7e8b7abafb3fb75f0",
               "name": "김○○",
               "title": "",
               "duty": "조교",
@@ -3858,7 +3967,7 @@
               "externalNumber": false
             },
             {
-              "personKey": "8cca19177ebb44630159b678",
+              "personKey": "3a64307f3acb125b266c0ea0",
               "name": "실○○",
               "title": "",
               "duty": "",
@@ -3876,7 +3985,7 @@
           "fax": "",
           "people": [
             {
-              "personKey": "6576ce4623c2430d98b97acf",
+              "personKey": "5ec0b163d4e557406036826c",
               "name": "김○○",
               "title": "",
               "duty": "",
@@ -3894,7 +4003,7 @@
           "fax": "",
           "people": [
             {
-              "personKey": "f5a6f7c8c33436fc20c0cb7e",
+              "personKey": "6daf00deddada910ff1ca96f",
               "name": "양○○",
               "title": "학과장",
               "duty": "",
@@ -3918,7 +4027,7 @@
           "fax": "",
           "people": [
             {
-              "personKey": "de482121195b397a29b281ba",
+              "personKey": "aa59590ebc7cb9838e5868da",
               "name": "혜전대학교 총동창회",
               "title": "",
               "duty": "",
@@ -3936,7 +4045,7 @@
           "fax": "",
           "people": [
             {
-              "personKey": "455dbde45ba589424fdb592e",
+              "personKey": "aaeb1c004fc3cd68c3b52757",
               "name": "전국대학노동조합 혜전대지부",
               "title": "",
               "duty": "",
@@ -3954,7 +4063,7 @@
           "fax": "",
           "people": [
             {
-              "personKey": "fe630648683f01aa4b67f9a2",
+              "personKey": "523eaeab7dd0346ff9c1c507",
               "name": "교직원아파트 경비실",
               "title": "",
               "duty": "",
@@ -3972,7 +4081,7 @@
           "fax": "",
           "people": [
             {
-              "personKey": "e0fc8754c38dea8b2cb4d5fb",
+              "personKey": "ffe93de32c20ecc359c6bbef",
               "name": "경비실",
               "title": "",
               "duty": "",
@@ -3990,7 +4099,7 @@
           "fax": "",
           "people": [
             {
-              "personKey": "b301fa54c99dbb0966de8ffc",
+              "personKey": "c1ac922445f34e0cc4f5cd9d",
               "name": "당직실",
               "title": "",
               "duty": "",
@@ -4008,7 +4117,7 @@
           "fax": "",
           "people": [
             {
-              "personKey": "6f4eab7d78b0cf5828c41d0a",
+              "personKey": "596461ca340e3eac3aed78e5",
               "name": "미화원실",
               "title": "",
               "duty": "",
@@ -4026,7 +4135,7 @@
           "fax": "",
           "people": [
             {
-              "personKey": "3e44c87d57c2577aefc31cc0",
+              "personKey": "9130efa7599899cfa95473af",
               "name": "카페테리아",
               "title": "",
               "duty": "",
@@ -4044,7 +4153,7 @@
           "fax": "",
           "people": [
             {
-              "personKey": "b59bbf1dddd0f32e5c64e003",
+              "personKey": "ccecbae074f50bda0aedf7bb",
               "name": "베이커리",
               "title": "",
               "duty": "",
@@ -4062,7 +4171,7 @@
           "fax": "",
           "people": [
             {
-              "personKey": "8d4b92b14a22a93fbf46ffe9",
+              "personKey": "51ed43d0845fea0d939e526c",
               "name": "충남산학융합원",
               "title": "",
               "duty": "",
@@ -4080,7 +4189,7 @@
           "fax": "",
           "people": [
             {
-              "personKey": "91a1004a7d78f279e68d57a0",
+              "personKey": "068295a1d716d0e209365b67",
               "name": "복사방",
               "title": "",
               "duty": "",
@@ -4098,7 +4207,7 @@
           "fax": "",
           "people": [
             {
-              "personKey": "7954559291fa1020f6806809",
+              "personKey": "3844abaef3f58a1c15b8f689",
               "name": "안경원",
               "title": "",
               "duty": "",
@@ -4116,7 +4225,7 @@
           "fax": "041-634-7223",
           "people": [
             {
-              "personKey": "21de2afa0cbc1dfdb8eb79b8",
+              "personKey": "b10c503979e67e8bb2fba565",
               "name": "박평순",
               "title": "",
               "duty": "",
