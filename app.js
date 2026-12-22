@@ -1,6 +1,7 @@
 "use strict";
 
-const APP_VERSION = "0.12.1";
+const APP_VERSION = "0.13.0";
+const DESKTOP_DIRECTORY_QUERY = "(min-width: 1000px)";
 const DIALS_SCHEMA_VERSION = "1.7";
 const DIALS_PAYLOAD_FIELDS = Object.freeze(["schemaVersion", "dataVersion", "generatedAt", "period", "title", "directoryMode", "contactExportEnabled", "categories"]);
 const DIALS_CATEGORY_FIELDS = Object.freeze(["id", "label", "organizations"]);
@@ -51,6 +52,8 @@ const state = {
   contactAnimateKey: "",
   browseExpanded: new Set(),
   browseAnimateKey: "",
+  desktopTreeExpansion: new Map(),
+  desktopTreeScroll: 0,
   deferredInstallPrompt: null,
   themePreference: "system",
   modalReturnFocus: null,
@@ -256,6 +259,15 @@ function bindEvents() {
   el.contactBrowseView.addEventListener("click", handleContactBrowseClick);
   el.contentView.addEventListener("click", handleBrowseTreeClick);
   el.contentView.addEventListener("click", handleResponsibilityClick);
+  el.contentView.addEventListener("click", handleDirectoryAction);
+  window.matchMedia?.(DESKTOP_DIRECTORY_QUERY)?.addEventListener?.("change", () => {
+    if (!state.payload || el.mainView.classList.contains("hidden")) return;
+    if (!isDesktopDirectory()) {
+      rememberDesktopTree();
+      expandMobileOrganization();
+    }
+    renderContent();
+  });
   el.prefixEnabledOption.addEventListener("change", updateNameDecorationControls);
   el.namePrefixInput.addEventListener("input", updateNameDecorationControls);
   el.suffixEnabledOption.addEventListener("change", updateNameDecorationControls);
@@ -924,6 +936,9 @@ function enterMainView() {
   el.dataDateLabel.textContent = state.payload?.dataVersion ? `${formatDate(state.payload.dataVersion)} 기준` : "";
   state.currentView = { type: "home" };
   state.browseExpanded.clear();
+  state.desktopTreeExpansion.clear();
+  state.desktopTreeScroll = 0;
+  el.contentView.innerHTML = "";
   state.searchQuery = "";
   el.globalSearchInput.value = "";
   el.clearSearchButton.classList.add("hidden");
@@ -1087,11 +1102,216 @@ function handleHistoryNavigation(event) {
 
 function renderContent() {
   if (!state.payload) return;
-  if (state.searchQuery) renderSearchResults();
-  else renderHome();
+  if (isDesktopDirectory()) renderDesktopDirectory();
+  else if (state.searchQuery) renderSearchResults();
+  else { expandMobileOrganization(); renderHome(); }
+}
+
+function isDesktopDirectory() {
+  return window.matchMedia?.(DESKTOP_DIRECTORY_QUERY)?.matches === true;
+}
+
+function directoryOrganizations() {
+  return state.categories.flatMap((category) => category.organizations.map((org, index) => ({
+    category, org, index, key: orgTreeKey(category.id, index),
+  })));
+}
+
+function selectedDesktopOrganization() {
+  const entries = directoryOrganizations();
+  const view = state.currentView;
+  return entries.find((item) => item.category.id === view.categoryId && item.index === view.orgIndex)
+    || entries[0] || null;
+}
+
+function expandMobileOrganization() {
+  const selected = selectedDesktopOrganization();
+  if (!selected || state.currentView.type !== "organization") return;
+  const { category, org, index } = selected;
+  state.browseExpanded.add(categoryTreeKey(category.id));
+  state.browseExpanded.add(majorTreeKey(category.id, org.major || category.label));
+  state.browseExpanded.add(orgTreeKey(category.id, index));
+}
+
+function organizationLabel(org) {
+  return org.categoryId === "facility" ? facilityDisplayName(org) : affiliationPath(org) || org.categoryLabel;
+}
+
+function desktopOrganizationButton(category, org, index, label, activeKey) {
+  const key = orgTreeKey(category.id, index);
+  const selected = key === activeKey;
+  return `<button type="button" class="desktop-org-button${selected ? " selected" : ""}" data-desktop-org="${escapeAttr(key)}"
+      ${selected ? 'aria-current="true"' : ""} title="${escapeAttr(organizationLabel(org))}">
+    <span>${escapeHtml(label)}</span>${org.fax ? '<span class="desktop-org-fax" title="FAX 있음">FAX</span>' : ""}
+  </button>`;
+}
+
+function desktopTreeGroup(key, label, children, active) {
+  const open = state.desktopTreeExpansion.get(key) ?? active;
+  return `<details class="desktop-tree-group" data-desktop-group="${escapeAttr(key)}"${open ? " open" : ""}>
+    <summary>${escapeHtml(label)}</summary><div>${children}</div></details>`;
+}
+
+function desktopTreeHtml(activeKey) {
+  return state.categories.filter((category) => category.organizations.length).map((category) => {
+    const keys = category.organizations.map((org, index) => orgTreeKey(category.id, index));
+    const active = keys.includes(activeKey);
+    const groups = category.id === "facility"
+      ? category.organizations.map((org, index) => desktopOrganizationButton(category, org, index, facilityDisplayName(org), activeKey)).join("")
+      : contactMajorGroups(category).map((group) => {
+        const items = group.items;
+        if (items.length === 1 && isDirectMajorOrganization(group.major, items[0].org)) {
+          return desktopOrganizationButton(category, items[0].org, items[0].orgIndex, group.major, activeKey);
+        }
+        const buttons = items.map(({ org, orgIndex }) =>
+          desktopOrganizationButton(category, org, orgIndex, org.minor || org.major, activeKey)).join("");
+        return desktopTreeGroup(majorTreeKey(category.id, group.major), group.major, buttons,
+          items.some(({ orgIndex }) => orgTreeKey(category.id, orgIndex) === activeKey));
+      }).join("");
+    return desktopTreeGroup(categoryTreeKey(category.id), category.label, groups, active || !activeKey);
+  }).join("");
+}
+
+function copyNumberButton(number, label) {
+  const text = String(number || "").trim();
+  if (!text) return "";
+  return `<button type="button" class="copy-number" data-copy-number="${escapeAttr(text)}"
+    aria-label="${escapeAttr(label + " " + text + " 복사")}" title="${escapeAttr(label + " 복사")}" aria-live="polite">복사</button>`;
+}
+
+function faxHtml(number) {
+  if (!number) return "";
+  return `<span class="fax-number"><span>FAX ${escapeHtml(number)}</span>${copyNumberButton(number, "FAX")}</span>`;
+}
+
+function directoryPhoneHtml(number, label, external = false) {
+  if (!number) return '<span class="desktop-empty-value">—</span>';
+  return `<span class="desktop-phone"><a href="tel:${escapeAttr(telHref(number))}">${escapeHtml(number)}</a>
+    ${external ? '<small>외부번호</small>' : ""}${copyNumberButton(number, label)}</span>`;
+}
+
+function desktopTableHtml(rows, search = false) {
+  if (!rows.length) return renderEmptyHtml("표시할 연락처가 없습니다.");
+  const showMobile = rows.some(({ record }) => visiblePersonalNumber(record));
+  const body = rows.map(({ record, org, personName }) => {
+    const duties = responsibilitiesOf(record);
+    const matched = search ? duties.find((line) => responsibilityMatches(line, state.searchQuery)) : "";
+    const excerpt = matched || duties[0] || "";
+    return `<tr>
+      <th scope="row">${escapeHtml(personName || record.name || "이름 없음")}</th>
+      ${search ? `<td>${escapeHtml(organizationLabel(org))}</td>` : ""}
+      <td>${escapeHtml(record.title || "—")}</td>
+      <td><div class="desktop-duty">${escapeHtml(record.duty || "—")}</div>
+        ${excerpt ? `<div class="desktop-task${matched ? " matching" : ""}">${escapeHtml(excerpt)} ${responsibilityInfoButton(record)}</div>` : ""}</td>
+      <td>${directoryPhoneHtml(record.extension, "연락처", record.externalNumber)}</td>
+      ${showMobile ? `<td>${directoryPhoneHtml(visiblePersonalNumber(record), "개인번호")}</td>` : ""}
+    </tr>`;
+  }).join("");
+  return `<div class="desktop-table-scroll"><table class="desktop-table">
+    <thead><tr><th scope="col">성명</th>${search ? '<th scope="col">소속</th>' : ""}
+      <th scope="col">직함</th><th scope="col">담당·업무분장</th><th scope="col">전화번호</th>
+      ${showMobile ? '<th scope="col">개인번호</th>' : ""}</tr></thead><tbody>${body}</tbody></table></div>`;
+}
+
+function searchFaxOrganizations(query) {
+  const tokens = tokenize(query);
+  if (!tokens.length) return [];
+  return directoryOrganizations().filter(({ category, org }) => {
+    if (!org.fax) return false;
+    const text = normalizeText([category.label, org.major, org.minor, "FAX 팩스", org.fax].join(" "));
+    const faxDigits = normalizeText(org.fax).replace(/\D/g, "");
+    return tokens.every((token) => {
+      const normalized = normalizeText(token);
+      const digits = normalized.replace(/\D/g, "");
+      return text.includes(normalized) || text.replace(/\s+/g, "").includes(normalized.replace(/\s+/g, ""))
+        || (digits.length >= 2 && /^[0-9().+\-]+$/.test(normalized) && faxDigits.includes(digits));
+    });
+  });
+}
+
+function faxSearchHtml(entries) {
+  if (!entries.length) return "";
+  return `<section class="fax-search-results" aria-label="소속 FAX 검색 결과">
+    <h2>소속 FAX · ${entries.length}건</h2><div class="fax-search-list">
+    ${entries.map(({ category, org }) => `<div class="fax-search-row"><span>${escapeHtml(organizationLabel(org) || category.label)}</span>${faxHtml(org.fax)}</div>`).join("")}
+    </div></section>`;
+}
+
+function rememberDesktopTree() {
+  const previousTree = el.contentView.querySelector?.(".desktop-directory-tree");
+  if (previousTree) {
+    state.desktopTreeScroll = previousTree.scrollTop;
+    previousTree.querySelectorAll("[data-desktop-group]").forEach((group) =>
+      state.desktopTreeExpansion.set(group.dataset.desktopGroup, group.open));
+  }
+}
+
+function renderDesktopDirectory() {
+  rememberDesktopTree();
+  const selected = selectedDesktopOrganization();
+  if (!selected) {
+    el.contentView.innerHTML = renderEmptyHtml(state.activeDirectoryMode === "public" ? "공개 전화번호부 준비 중" : "표시할 소속이 없습니다.", state.publicDataError || "");
+    return;
+  }
+  let main;
+  if (state.searchQuery) {
+    const people = searchPeople();
+    const faxes = searchFaxOrganizations(state.searchQuery);
+    const rows = people.flatMap((person) => person.affiliations.map((record) => ({
+      personName: person.name,
+      record: { ...record, _affiliationKey: record.key },
+      org: { ...record, categoryId: record.categoryId },
+    })));
+    main = `<div class="desktop-directory-heading"><h1>검색 결과</h1><span>${people.length}명 · FAX ${faxes.length}건</span></div>
+      ${faxSearchHtml(faxes)}${rows.length ? desktopTableHtml(rows, true) : (faxes.length ? "" : renderEmptyHtml("검색 결과가 없습니다."))}`;
+  } else {
+    const { org, category } = selected;
+    const count = uniqueOrgRecords(org).length;
+    main = `<div class="desktop-directory-heading"><div><small>${escapeHtml(category.label)}</small><h1>${escapeHtml(organizationLabel(org))}</h1></div>
+      <span>${count}명</span></div>
+      ${org.fax ? `<div class="desktop-organization-fax">${faxHtml(org.fax)}</div>` : ""}
+      ${org.people.length ? desktopTableHtml(org.people.map((record) => ({ record, org }))) : renderEmptyHtml(org.fax ? "FAX 전용 연락처" : "표시할 연락처가 없습니다.")}`;
+  }
+  el.contentView.innerHTML = `<div class="desktop-directory">
+    <nav class="desktop-directory-tree" aria-label="소속 탐색">${desktopTreeHtml(state.searchQuery ? "" : selected.key)}</nav>
+    <section class="desktop-directory-main" aria-label="연락처 목록">${main}</section>
+  </div>`;
+  const tree = el.contentView.querySelector?.(".desktop-directory-tree");
+  if (tree) tree.scrollTop = state.desktopTreeScroll;
+}
+
+async function handleDirectoryAction(event) {
+  const organization = event.target.closest("[data-desktop-org]");
+  if (organization) {
+    const entry = directoryOrganizations().find((item) => item.key === organization.dataset.desktopOrg);
+    if (!entry) return;
+    navigateToView({ type: "organization", categoryId: entry.category.id, orgIndex: entry.index });
+    const button = Array.from(el.contentView.querySelectorAll("[data-desktop-org]")).find((item) => item.dataset.desktopOrg === entry.key);
+    button?.focus({ preventScroll: true });
+    return;
+  }
+  const copy = event.target.closest("[data-copy-number]");
+  if (!copy) return;
+  const number = copy.dataset.copyNumber;
+  if (!number || !state.payload) return;
+  try {
+    if (!navigator.clipboard?.writeText) throw new Error("Clipboard unavailable");
+    await navigator.clipboard.writeText(number);
+    copy.textContent = "복사됨";
+    window.setTimeout(() => { if (copy.isConnected) copy.textContent = "복사"; }, 1400);
+  } catch {
+    if (!state.payload || !copy.isConnected) return;
+    showModal({
+      title: "번호 복사",
+      body: '<input class="number-copy-input" type="text" readonly aria-label="복사할 번호" value="' + escapeAttr(number) + '">',
+      actions: [{ label: "닫기", primary: true, onClick: closeModal }],
+    });
+    window.setTimeout(() => el.modalBody.querySelector(".number-copy-input")?.select(), 20);
+  }
 }
 
 function renderHome() {
+  if (isDesktopDirectory()) { renderDesktopDirectory(); return; }
   // 첫 배포의 공개 파일은 비어 있습니다. 관리자 승인 데이터가 게시되기 전에는
   // 빈 조직 목록을 펼치게 하지 않고 준비 상태를 알려 줍니다.
   if (state.activeDirectoryMode === "public" &&
@@ -1153,7 +1373,7 @@ function browseFacilityCardHtml(org) {
   return `<article class="facility-flat-card">
     <div class="facility-flat-header">
       <strong>${escapeHtml(facilityName)}</strong>
-      ${fax ? `<span class="facility-flat-fax">FAX ${escapeHtml(fax)}</span>` : ""}
+      ${faxHtml(fax)}
     </div>
     ${recordHtml ? `<div class="facility-flat-records">${recordHtml}</div>` : ""}
   </article>`;
@@ -1210,7 +1430,7 @@ function browseMajorNodeHtml(category, group) {
   const children = expanded ? browseChildrenShellHtml(treeKey, childHtml) : "";
   const directFax = unique(directItems.map(({ org }) => String(org.fax || "").trim()).filter(Boolean))[0] || "";
   return `<section class="browse-tree-node level-1${expanded ? " expanded" : ""}" data-browse-node-key="${escapeAttr(treeKey)}">
-    ${browseDisclosureRowHtml({ treeKey, expanded, level: 1, label: group.major, detail: `${keys.length}명`, rightDetail: directFax ? `FAX ${directFax}` : "" })}
+    ${browseDisclosureRowHtml({ treeKey, expanded, level: 1, label: group.major, detail: `${keys.length}명`, rightDetail: directFax })}
     ${children}
   </section>`;
 }
@@ -1220,22 +1440,22 @@ function browseOrganizationNodeHtml(category, org, orgIndex) {
   const expanded = state.browseExpanded.has(treeKey);
   const label = org.minor || org.major || "소속 없음";
   const records = uniqueOrgRecords(org);
-  const childHtml = records.map((record) => browseTreePersonRowHtml(record, 3, false)).join("") || renderEmptyHtml("표시할 인물이 없습니다.");
+  const childHtml = records.map((record) => browseTreePersonRowHtml(record, 3, false)).join("") || renderEmptyHtml(org.fax ? "FAX 전용 연락처" : "표시할 인물이 없습니다.");
   const children = expanded ? browseChildrenShellHtml(treeKey, childHtml) : "";
   const fax = String(org?.fax || "").trim();
   return `<section class="browse-tree-node level-2${expanded ? " expanded" : ""}" data-browse-node-key="${escapeAttr(treeKey)}">
-    ${browseDisclosureRowHtml({ treeKey, expanded, level: 2, label, detail: `${records.length}명`, rightDetail: fax ? `FAX ${fax}` : "" })}
+    ${browseDisclosureRowHtml({ treeKey, expanded, level: 2, label, detail: `${records.length}명`, rightDetail: fax })}
     ${children}
   </section>`;
 }
 
 function browseDisclosureRowHtml({ treeKey, expanded, level, label, detail = "", rightDetail = "" }) {
-  return `<div class="browse-tree-row" data-tree-level="${Number(level) || 0}">
+  return `<div class="browse-tree-row${rightDetail ? " has-fax" : ""}" data-tree-level="${Number(level) || 0}">
     <button class="browse-tree-toggle" type="button" data-browse-tree-toggle data-tree-key="${escapeAttr(treeKey)}" aria-expanded="${expanded ? "true" : "false"}">
       <span class="browse-tree-chevron${expanded ? " open" : ""}" aria-hidden="true">›</span>
       <span class="browse-tree-label"><strong>${escapeHtml(label || "소속 없음")}</strong>${detail ? `<small>${escapeHtml(detail)}</small>` : ""}</span>
-      ${rightDetail ? `<span class="tree-row-meta">${escapeHtml(rightDetail)}</span>` : ""}
     </button>
+    ${faxHtml(rightDetail)}
   </div>`;
 }
 
@@ -1427,9 +1647,9 @@ function phoneLineHtml(label, number, externalNumber = false) {
   return `<div class="phone-line"><span>${escapeHtml(label)}</span><a href="tel:${escapeAttr(telHref(number))}">${escapeHtml(display)}</a></div>`;
 }
 
-function renderSearchResults() {
+function searchPeople() {
   const tokens = tokenize(state.searchQuery);
-  const full = state.people.filter((person) => personMatchesTokens(person, tokens));
+  const full = state.people.filter((person) => personMatchesTokens(person, tokens, false));
   // 업무분장 검색은 띄어쓰기/부분 일치를 허용하고 부분 관련자를 뒤에 배치합니다.
   const related = tokens.length > 1 ? state.people.filter((person) =>
     !full.includes(person) && person.affiliations.some((a) =>
@@ -1442,10 +1662,17 @@ function renderSearchResults() {
       responsibilitiesOf(item).some((line) => phrase.length >= 2 && normalizeText(line).replace(/\s+/g, "").includes(phrase))) ? 1 : 0;
     return score(b) - score(a);
   }).concat(related);
+  return results;
+}
+
+function renderSearchResults() {
+  const results = searchPeople();
+  const faxes = searchFaxOrganizations(state.searchQuery);
   const cards = results.map(searchPersonCardHtml).join("");
   el.contentView.innerHTML = `
-    <div class="page-heading"><h1>검색 결과</h1><p>${results.length}명 · 여러 소속을 가진 사람은 한 카드에 함께 표시됩니다.</p></div>
-    <div class="people-list">${cards || renderEmptyHtml("검색 결과가 없습니다.", "이름, 소속 또는 번호를 다른 방식으로 입력해 보세요.")}</div>`;
+    <div class="page-heading"><h1>검색 결과</h1><p>${results.length}명 · FAX ${faxes.length}건</p></div>
+    ${faxSearchHtml(faxes)}
+    <div class="people-list">${cards || (faxes.length ? "" : renderEmptyHtml("검색 결과가 없습니다.", "이름, 소속 또는 번호를 다른 방식으로 입력해 보세요."))}</div>`;
 }
 
 function searchPersonCardHtml(person) {
@@ -1462,7 +1689,7 @@ function searchPersonCardHtml(person) {
     if (visiblePersonalNumber(a)) {
       phones.push(`<a href="tel:${escapeAttr(telHref(a.mobile))}">개인번호 ${escapeHtml(a.mobile)}</a>`);
     }
-    if (a.fax) phones.push(`<a href="tel:${escapeAttr(telHref(a.fax))}">FAX ${escapeHtml(a.fax)}</a>`);
+    if (a.fax) phones.push(faxHtml(a.fax));
     return `<div class="affiliation-item">
       <div class="affiliation-title"><strong>${escapeHtml(orgPath || a.categoryLabel)}</strong>${a.title ? `<span>${escapeHtml(a.title)}</span>` : ""}${a.recordType === "CONTACT" ? `<span class="record-type-label">시설·업체</span>` : ""}</div>
       ${a.duty ? `<div class="person-duty">담당 · ${escapeHtml(a.duty)}</div>` : ""}
@@ -1477,11 +1704,11 @@ function searchPersonCardHtml(person) {
   </article>`;
 }
 
-function personMatchesTokens(person, tokens) {
+function personMatchesTokens(person, tokens, includeFax = true) {
   if (!tokens.length) return true;
   const textParts = [person.name];
   person.affiliations.forEach((a) => textParts.push(
-    a.categoryLabel, a.major, a.minor, a.title, a.duty, a.extension, a.fax,
+    a.categoryLabel, a.major, a.minor, a.title, a.duty, a.extension, includeFax ? a.fax : "",
     a.recordType === "CONTACT" ? "시설 업체 연락처" : "인물",
     a.externalNumber ? "외부번호" : "",
   ));
@@ -2041,7 +2268,7 @@ function contactMajorNodeHtml(category, group) {
   });
   const directFax = unique(directItems.map(({ org }) => String(org.fax || "").trim()).filter(Boolean))[0] || "";
   return `<section class="contact-tree-node level-1${expanded ? " expanded" : ""}" data-contact-node-key="${escapeAttr(treeKey)}">
-    ${contactDisclosureRowHtml({ treeKey, expanded, level: 1, label: group.major, detail: `${keys.length}명`, rightDetail: directFax ? `FAX ${directFax}` : "", checkboxHtml })}
+    ${contactDisclosureRowHtml({ treeKey, expanded, level: 1, label: group.major, detail: `${keys.length}명`, rightDetail: directFax, checkboxHtml })}
     ${children}
   </section>`;
 }
@@ -2065,7 +2292,7 @@ function contactOrganizationNodeHtml(category, org, orgIndex) {
   const children = expanded ? contactChildrenShellHtml(treeKey, childHtml) : "";
   const fax = String(org?.fax || "").trim();
   return `<section class="contact-tree-node level-2${expanded ? " expanded" : ""}" data-contact-node-key="${escapeAttr(treeKey)}">
-    ${contactDisclosureRowHtml({ treeKey, expanded, level: 2, label, detail: `${keys.length}명`, rightDetail: fax ? `FAX ${fax}` : "", checkboxHtml })}
+    ${contactDisclosureRowHtml({ treeKey, expanded, level: 2, label, detail: `${keys.length}명`, rightDetail: fax, checkboxHtml })}
     ${children}
   </section>`;
 }
